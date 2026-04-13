@@ -1,0 +1,40 @@
+{
+  "name": "@onebrain/audit-cli",
+  "version": "0.1.0",
+  "description": "AI-powered smart contract security auditor. Static analysis for Solidity with pattern-based vulnerability detection.",
+  "type": "module",
+  "bin": {
+    "audit-sol": "./audit.mjs"
+  },
+  "main": "./audit.mjs",
+  "exports": {
+    ".": "./audit.mjs",
+    "./patterns": "./src/patterns.mjs",
+    "./report": "./src/report.mjs",
+    "./fetch": "./src/fetch-contract.mjs"
+  },
+  "keywords": [
+    "solidity",
+    "smart-contract",
+    "security",
+    "audit",
+    "vulnerability",
+    "ethereum",
+    "base",
+    "arbitrum",
+    "optimism",
+    "reentrancy",
+    "defi"
+  ],
+  "author": "one-brain",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "audit.mjs",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
